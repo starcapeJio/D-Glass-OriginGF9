@@ -1,14 +1,10 @@
 <div align="center">
 
-# D-Glass OriginGF9
+<img src="media/cover.svg" width="100%" alt="D-Glass OriginGF9 · Film Library / LUT">
 
-**Panasonic LUMIX DC-GF9　/　胶卷架 · LUT 直出 · Film Library**
+**D-Glass OriginGF9　/　松下 DC-GF9 胶卷架与 LUT 直出**
 
 [**安装器 v1.0.12**](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.12)　·　[固件源码](firmware/)　·　[Windows 管理器](manager/)　·　[实机记录](#实机记录)　·　[开发与测试](#开发与测试)
-
-<img src="media/fuji.jpg" width="760" alt="手持 GF9 实拍，胶卷架正在浏览 FUJI 分类">
-
-*GF9 实拍 · FUJI 分类，当前选中 CC*
 
 </div>
 
@@ -59,6 +55,10 @@
 *以上界面与动画来自 ARM 仿真，实际色彩和播放速度以相机为准。*
 
 ## 实机记录
+
+<img src="media/fuji.jpg" width="760" alt="手持 GF9 实拍，胶卷架正在浏览 FUJI 分类">
+
+*GF9 实拍 · FUJI 分类，当前选中 CC*
 
 | 黑银机身 · GR 胶卷架 | 橙色机身 · Leica CINE 取景侧栏 |
 | --- | --- |
