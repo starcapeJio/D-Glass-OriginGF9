@@ -1,0 +1,16 @@
+zpitt_font.h
+out/
+SD/
+.zig-cache/
+__pycache__/
+*.BIN
+*.bin
+*.elf
+*.jpg
+*.png
+*.DAT
+*.CFG
+*.zip
+*.ttf
+*.ttc
+*.otf
