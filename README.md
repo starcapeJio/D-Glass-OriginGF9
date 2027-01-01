@@ -4,6 +4,14 @@ Panasonic LUMIX DC-GF9 · 胶卷架与 LUT 直出项目
 
 **[进入 LDR 固件源码与构建说明](firmware/README.md)** · [AGPLv3](firmware/LICENSE) · 包含 ARM 仿真与本地字形生成工具。
 
+## 安装器 Release
+
+**[GF9 D-Glass 完整安装器 v1.0.12](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.12)**：Windows 完整安装器（发布 zip 内含 EXE、手册与校验值；另附离线界面仿真）。**安装器源码不在本仓库中。** 安装器会写入 key / loader6 等底层组件；1.0.12 未在真实 GF9 上复测，操作前请阅读发布说明与用户手册。
+
+## 函数列表与地址映射
+
+[analysis/function-maps](analysis/function-maps/README.md)：GF10 → GF9 函数对照、GF9 必需地址与运行时映射。**仅公开函数 / 符号 / 地址等分析元数据；不含固件明文字节、原厂固件、解密分区、RAM 转储或密钥。**
+
 根目录是可单独使用的组件。当前提供可移植的 C99 胶卷架解码器、卷位计算和离线资源校验工具，按 RC3.1 资源格式独立编写。它不能单独编译成完整 LDR 或用于刷机。
 
 ## 快速测试
@@ -39,7 +47,7 @@ Python 3.10+，无需第三方依赖。传入本地解压目录，其中应有 G
 
     python verify_library.py /path/to/library
 
-只读检查库长度、R/T 图块数量要求、编号、库绑定及图块 CRC。通过返回 0，异常返回非零。此检查不覆盖动画、预设、固件真实性或设备兼容性。安装器可在独立的 installer/ 目录接入此命令，当前未包含安装器。
+只读检查库长度、R/T 图块数量要求、编号、库绑定及图块 CRC。通过返回 0，异常返回非零。此检查不覆盖动画、预设、固件真实性或设备兼容性。安装器可在独立的 installer/ 目录接入此命令；当前未包含安装器源码，安装器成品见上方的 Release。
 
 test_shelf 也可接收多个 R/T 文件路径进行实际解码。本地验证覆盖 25 卷和 64 卷库，共 182 个图块文件。测试数据不随仓库分发。
 
@@ -47,4 +55,4 @@ test_shelf 也可接收多个 R/T 文件路径进行实际解码。本地验证�
 
 仅适用于 GF9 项目的资源格式。未包含 Panasonic 原厂固件、解密分区、RAM 转储、原厂加载器、第三方字库或 LUT 素材。请勿在 Issue 或 PR 中上传这些文件。
 
-感谢 ZPITT 的 GF10 项目、Nova GX85 和 GX9 项目，以及各位 LUT 作者。根目录 MIT 许可仅覆盖独立实现。firmware/ 目录单独采用 AGPLv3，详见其来源说明。
+感谢 ZPITT 的 GF10 项目、Nova GX85 和 GX9 项目，以及各位 LUT 作者。根目录与 analysis/ 的 MIT 许可仅覆盖独立实现与分析资料。firmware/、manager/ 目录分别采用 AGPLv3，详见其来源说明。
