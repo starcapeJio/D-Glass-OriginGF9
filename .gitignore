@@ -1,0 +1,16 @@
+build/
+*.BIN
+*.bin
+*.elf
+*.zip
+*.exe
+*.o
+*.DAT
+*.CFG
+*.dump
+*.raw
+*.cube
+*.log
+.env
+__pycache__/
+test_shelf
