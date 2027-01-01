@@ -1,0 +1,12 @@
+data/
+gx9/
+*.dll
+*.gf9lib
+*.cube
+*.gx3
+*.bin
+*.BIN
+*.zip
+*.exe
+.venv/
+__pycache__/
