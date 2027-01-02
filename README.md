@@ -6,7 +6,7 @@
 
 <kbd>DC-GF9</kbd>　<kbd>源码 RC3.1</kbd>　<kbd>Film Library 2.0</kbd>
 
-[**安装器与手册**](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.12)　·　[三种拍法](#三种拍法)　·　[自定义预设](#自定义预设)　·　[胶卷管理器](#胶卷管理器)　·　[实机记录](#实机记录)　·　[开发与测试](#开发与测试)
+[**安装器与手册**](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.13)　·　[三种拍法](#三种拍法)　·　[自定义预设](#自定义预设)　·　[胶卷管理器](#胶卷管理器)　·　[实机记录](#实机记录)　·　[开发与测试](#开发与测试)
 
 </div>
 
@@ -15,7 +15,7 @@
 长按 **DISP**，边取景边调色。长按 **MENU/SET**，在胶卷架上挑一卷。两处用的是同一套 LUT，选中就能看到效果。
 
 > [!WARNING]
-> **仅适用于 Panasonic DC-GF9。** [Windows 安装器 v1.0.12](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.12) 会写入 key、loader6 等底层组件，尚未在真机上复测。请先阅读发布说明和手册，或先查看安装流程仿真。
+> **仅适用于 Panasonic DC-GF9。** [Windows 安装器 v1.0.13](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.13) 会写入 key、loader6 等底层组件，尚未在真机上复测。请先阅读发布说明和手册，或先查看安装流程仿真。
 
 ## 界面一览
 
@@ -87,7 +87,7 @@
 | --- | --- |
 | ![GF9 实机选中 Cinema Yellow L](media/gr.jpg) | ![橙色 GF9 拍摄玩偶，显示侧栏与强度](media/orange.jpg) |
 
-实拍记录了已有版本在 GF9 上运行的胶卷架与侧栏。照片不代表 v1.0.12 安装器或公开源码重编译版已完成真机验证。
+实拍记录了已有版本在 GF9 上运行的胶卷架与侧栏。照片不代表 v1.0.13 安装器或公开源码重编译版已完成真机验证。
 
 
 ## 常见问题
@@ -109,7 +109,7 @@
 <details>
 <summary><b>第一次使用该下载什么？</b></summary>
 
-[发布页](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.12)提供 Windows 安装器、手册、校验值及离线仿真。安装器源码不在本仓库中。安装器默认使用 OriginGF9 A4.1。单独的 LDR 包仅供已完成首次安装的用户更新。想先了解安装流程，可查看离线仿真。
+[发布页](https://github.com/starcapeJio/D-Glass-OriginGF9/releases/tag/v1.0.13)提供 Windows 安装器、手册、校验值及离线仿真。安装器源码不在本仓库中。安装器默认使用 OriginGF9 A4.1。单独的 LDR 包仅供已完成首次安装的用户更新。想先了解安装流程，可查看离线仿真。
 
 </details>
 
